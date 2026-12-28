@@ -31,22 +31,22 @@ Total: **57,214** lines of code across **295** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 3,510 · **Forks**: 235 · **Open issues**: 177 · **Contributors**: 5
+- **Stars**: 3,515 · **Forks**: 235 · **Open issues**: 177 · **Contributors**: 5
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 9 · **Closed issues**: 93 · **Open issues**: 84 · **Commits**: 91
+- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 9 · **Closed issues**: 94 · **Open issues**: 83 · **Commits**: 91
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 0 | 1 | 1 | 9 | 6 |
-| last60d | 2026-10-28 | 0 | 0 | 2 | 3 | 24 | 9 |
-| 90d | 2026-09-28 | 0 | 0 | 2 | 5 | 39 | 13 |
-| last180d | 2026-06-30 | 0 | 0 | 6 | 24 | 74 | 47 |
-| 360d | 2026-01-01 | 0 | 0 | 9 | 93 | 84 | 91 |
-| last720d | 2025-01-06 | 0 | 0 | 9 | 93 | 84 | 91 |
+| 30d | 2026-11-28 | 0 | 0 | 1 | 1 | 8 | 6 |
+| last60d | 2026-10-29 | 0 | 0 | 2 | 3 | 23 | 7 |
+| 90d | 2026-09-29 | 0 | 0 | 2 | 5 | 37 | 12 |
+| last180d | 2026-07-01 | 0 | 0 | 6 | 25 | 73 | 44 |
+| 360d | 2026-01-02 | 0 | 0 | 9 | 94 | 83 | 91 |
+| last720d | 2025-01-07 | 0 | 0 | 9 | 94 | 83 | 91 |
 
 ## Improve this data
 
@@ -57,4 +57,4 @@ Install metadata for wecom-cli lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:36:53Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:36:14Z._
